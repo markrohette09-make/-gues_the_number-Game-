@@ -1,1 +1,1 @@
-# -gues_the_number-Game-
+# gues_the_number-Game
